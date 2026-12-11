@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.17.1"
+  version: "0.17.2"
 
 package:
   name: numpy_groupies
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/numpy_groupies/numpy_groupies-${{ version }}.tar.gz
-  sha256: f220c03564a27dee1416064fa93fd9636b9eaac3495d371d8ef65f84809121f8
+  sha256: 3081e3fdd504318faaeb33bb8551f73b8913fa931f56b5eabc2934482357aa01
 
 build:
   number: 0
